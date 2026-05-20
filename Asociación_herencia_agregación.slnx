@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Asociación_herencia_agregación/Asociación_herencia_agregación.vcxproj" />
+</Solution>
